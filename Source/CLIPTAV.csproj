@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Release</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>CLIPTAV</RootNamespace>
+    <AssemblyName>CLIPTAV</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+    <Optimize>true</Optimize>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>..\Brand\CLIPTAV.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System"/><Reference Include="System.Core"/><Reference Include="System.Drawing"/>
+    <Reference Include="System.Windows.Forms"/><Reference Include="System.Runtime.Serialization"/><Reference Include="System.Security"/>
+    <Compile Include="App.cs"/><Compile Include="Model.cs"/><Compile Include="Native.cs"/><Compile Include="Brand.cs"/><Compile Include="I18n.cs"/><Compile Include="Tests.cs"/><Compile Include="AssemblyInfo.cs"/>
+    <EmbeddedResource Include="..\Brand\CLIPTAV.ico"><LogicalName>CLIPTAV.ico</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="translations.txt"><LogicalName>CLIPTAV.translations</LogicalName></EmbeddedResource>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets"/>
+</Project>
