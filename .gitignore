@@ -1,0 +1,8 @@
+CLIPTAV.exe
+Source/bin/
+Source/obj/
+test-results.txt
+app-preview*.png
+Previews/
+history.dat*
+*.tmp
