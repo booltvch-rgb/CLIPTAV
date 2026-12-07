@@ -1,0 +1,20 @@
+CLIPTAV 1.1.0 — Initial public release candidate
+
+Included in this release:
+- CLIPTAV identity, original logo and matching Windows application icon.
+- Redesigned clipboard panel, preview area and settings.
+- English, Hebrew, Arabic, Russian, French and Spanish interface translations.
+- Automatic Windows display-language selection and a manual language override.
+- Optional partner link in Settings to support continued development.
+- Compatibility with history from the earlier ClipboardMate build.
+
+Core clipboard features:
+- Exact-text deduplication, rolling unpinned history and permanent pins.
+- Configurable global opening shortcut and per-pinned-item shortcuts.
+- Search, paging, keyboard navigation, tray operation and local persistence.
+
+Verification and limits:
+61 automated checks passed in the development Windows environment.
+Windows DPAPI encryption could not be exercised under the restricted test account; file persistence tests used an injected test cipher. The shipped app always uses DPAPI.
+Third-party automatic paste, actual Windows sign-in startup and manual tray interaction still require ordinary-desktop acceptance testing.
+The executable is currently unsigned. It has not been submitted to any software directory or malware-scanning service as part of this kit.

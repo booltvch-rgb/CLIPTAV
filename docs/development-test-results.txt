@@ -1,0 +1,68 @@
+﻿CLIPTAV verification — 2026-12-07 11:37:32Z
+OS: Microsoft Windows NT 10.0.26200.0; process bits: 64
+LIMIT: Native DPAPI is unavailable under this restricted execution account: פעולת הגנת הנתונים לא הצליחה. ייתכן שהסיבה לכך היא שפרופיל המשתמש לא נטען עבור הקשר המשתמש של הליך המשנה הנוכחי, מצב שעלול להתרחש כאשר הליך המשנה מתחזה.
+File persistence tests use an injected AES test cipher. The shipped app always uses DPAPI and never falls back.
+PASS Exact Unicode text deduplicates and increments frequency
+PASS Case, whitespace, newline and Unicode normalization remain distinct
+PASS 75 pins survive rolling eviction of 100 unpinned copies
+PASS Oldest unpinned records evicted first
+PASS Unpin removes binding and obeys history limit
+PASS Pinned search spans more than one page
+PASS Newest first, frequency ranks remaining comparable entries
+PASS Reused item immediately moves to top
+PASS Old frequency decays with recency
+PASS Settings, Unicode, pin and shortcut round-trip
+PASS Language preference persists with history
+PASS Persistence encryption boundary contains no plaintext marker
+PASS Corrupt main history recovers backup
+PASS Deletion is scrubbed from backup
+PASS Both corrupt files cause failure without overwriting them
+PASS First run creates an empty state
+PASS Shortcut canonicalization
+PASS Windows and Shift modifiers
+PASS Reject invalid binding: M
+PASS Reject invalid binding: Shift+M
+PASS Reject invalid binding: Ctrl+Ctrl+M
+PASS Reject invalid binding: Ctrl+A+B
+PASS Reject invalid binding: Ctrl+NoSuchKey
+PASS Reject invalid binding: Ctrl+0x41
+PASS Reject invalid binding: Ctrl+
+PASS Reject invalid binding: Ctrl+ControlKey
+PASS SendInput structure size matches native architecture
+PASS New profiles use CLIPTAV data folder
+PASS Existing release history is reused without copying or overwriting
+PASS Existing CLIPTAV data takes priority and legacy data stays untouched
+PASS Application icon embedded as managed resource
+PASS Embedded CLIPTAV icon decodes successfully
+PASS Windows executable icon resource can be extracted
+PASS Windows clipboard listener registration
+PASS Clipboard listener cleanup
+PASS Global Ctrl+Alt+Shift+F24 registration
+PASS Windows rejects duplicate global shortcut
+PASS UI shows at most 40 records on a page
+PASS UI first row is most recent
+PASS Pinned view paginates without truncating pins
+PASS Second pinned page contains remaining 25 entries
+PASS Hebrew search across all pages and full multiline preview
+PASS Empty search results handled
+PASS RTL form renders successfully to bitmap
+PASS Compact layout preserves history and search space
+PASS Automatic language follows Windows primary display language
+PASS Unsupported Windows language falls back to English; manual preference overrides auto
+PASS Translation table covers all six languages without empty entries
+PASS Localized main window and direction: he
+PASS Language selector and requested partner link: he
+PASS Localized main window and direction: en
+PASS Language selector and requested partner link: en
+PASS Localized main window and direction: ar
+PASS Language selector and requested partner link: ar
+PASS Localized main window and direction: ru
+PASS Language selector and requested partner link: ru
+PASS Localized main window and direction: fr
+PASS Language selector and requested partner link: fr
+PASS Localized main window and direction: es
+PASS Language selector and requested partner link: es
+PASS Rendered UI has no untranslated keys: 
+RESULT: ALL EXECUTABLE CHECKS PASSED; native DPAPI verification remains blocked by test account
+Limits: tests did not modify the user's clipboard, startup registry, or inject keys into other apps.
+End-to-end automatic paste into third-party apps, tray interaction and sign-in startup require manual verification.

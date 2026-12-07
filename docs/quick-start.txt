@@ -1,0 +1,23 @@
+CLIPTAV — QUICK START
+
+1. Extract the ZIP into a permanent folder and run CLIPTAV.exe.
+2. Copy some text. Press Ctrl+M to open CLIPTAV.
+3. Type to search your history. Use Up/Down and Enter to select an entry.
+4. Right-click an entry to pin it. A pinned entry can have its own global shortcut.
+5. Open Settings to change the opening shortcut, unpinned history limit, automatic paste, sign-in startup or interface language.
+6. Use Pause capture before copying text you do not want saved. CLIPTAV does not automatically identify or exclude passwords.
+7. Closing or hiding the panel leaves CLIPTAV running in the tray. Choose Exit from the tray menu to stop it.
+
+Language: Automatic is the default and follows the Windows display language. Unsupported Windows languages use English. Saving a different language restarts CLIPTAV.
+
+History: New users store data in %LOCALAPPDATA%\CLIPTAV. Existing ClipboardMate history is reused in its old folder if no newer CLIPTAV history exists. Files are encrypted for the current Windows account.
+
+Portable executable: No installer is required, but history is kept in the user profile, not alongside the EXE. The history therefore is not portable between Windows accounts.
+
+Privacy: Any text copied while capture is active may be saved, including sensitive text. Pause capture, delete an item or clear history when needed. A separate option can clear the current Windows clipboard. These controls do not manage Windows Win+V history.
+
+Automatic paste: CLIPTAV checks the target window and waits for modifier keys to be released. Windows can block input to elevated applications; if automatic paste fails, use Ctrl+V yourself.
+
+Support development: Settings contains an optional link to https://www.perfumeisaweapon.com/. It opens the default browser only when clicked. No purchase is required to use CLIPTAV.
+
+Uninstall: Disable sign-in startup in Settings, exit via the tray, then delete the application folder. Delete its local history folder too if you wish to remove stored history.
